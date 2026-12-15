@@ -1,4 +1,6 @@
 {
+  "latest_version": "1.0.0",
+  "update_url": "https://rootedready.io",
   "rootedready-voices-small-v1": {
     "urls": [
       "https://archive.org/download/rootedready-voices-small-v1/rootedready-voices-small-v1.zip",
@@ -43,9 +45,5 @@
       "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/zips/ffmpeg_windows_amd64.zip"
     ],
     "sha256": "4691d9c11834b4cc5ea8f233f674479c19417c95a0e4f01a4fdb824cf0d081bc"
-  }
-  {
-  "latest_version": "1.0.0",
-  "update_url": "https://rootedready.io"
   }
 }
