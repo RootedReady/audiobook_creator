@@ -9,6 +9,10 @@
       "required": true,
       "wheel": "python_docx-1.2.0-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/python_docx-1.2.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/python-docx/python_docx-1.2.0-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/python_docx-1.2.0-py3-none-any.whl"
+      ],
       "sha256": "3fd478f3250fbbbfd3b94fe1e985955737c145627498896a8a6bf81f4baf66c7"
     },
     {
@@ -19,7 +23,15 @@
       "wheel_x64": "lxml-6.0.2-cp312-cp312-win_amd64.whl",
       "wheel_x86": "lxml-6.0.2-cp312-cp312-win32.whl",
       "url_x64": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/lxml-6.0.2-cp312-cp312-win_amd64.whl",
+      "urls_x64": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/python-docx/lxml-6.0.2-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/lxml-6.0.2-cp312-cp312-win_amd64.whl"
+      ],
       "url_x86": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/lxml-6.0.2-cp312-cp312-win32.whl",
+      "urls_x86": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/python-docx/lxml-6.0.2-cp312-cp312-win32.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/lxml-6.0.2-cp312-cp312-win32.whl"
+      ],
       "sha256_x64": "72c87e5ee4e58a8354fb9c7c84cbf95a1c8236c127a5d1b7683f04bed8361e1f",
       "sha256_x86": "3ae2ce7d6fedfb3414a2b6c5e20b249c4c607f72cb8d2bb7cc9c6ec7c6f4e849"
     },
@@ -29,6 +41,10 @@
       "required": true,
       "wheel": "pypdf-6.5.0-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/pypdf/pypdf-6.5.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/pypdf/pypdf-6.5.0-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/pypdf/pypdf-6.5.0-py3-none-any.whl"
+      ],
       "sha256": "9cef8002aaedeecf648dfd9ff1ce38f20ae8d88e2534fced6630038906440b25"
     },
     {
@@ -37,6 +53,10 @@
       "required": true,
       "wheel": "reportlab-4.4.4-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/reportlab/reportlab-4.4.4-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/reportlab/reportlab-4.4.4-py3-none-any.whl"
+      ],
       "sha256": "299b3b0534e7202bb94ed2ddcd7179b818dcda7de9d8518a57c85a58a1ebaadb"
     },
     {
@@ -47,7 +67,15 @@
       "wheel_x64": "pillow-12.0.0-cp312-cp312-win_amd64.whl",
       "wheel_x86": "pillow-12.0.0-cp312-cp312-win32.whl",
       "url_x64": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win_amd64.whl",
+      "urls_x64": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/pillow/pillow-12.0.0-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win_amd64.whl"
+      ],
       "url_x86": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win32.whl",
+      "urls_x86": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/pillow/pillow-12.0.0-cp312-cp312-win32.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/pillow/pillow-12.0.0-cp312-cp312-win32.whl"
+      ],
       "sha256_x64": "9fe611163f6303d1619bbcb653540a4d60f9e55e622d60a3108be0d5b441017a",
       "sha256_x86": "dd333073e0cacdc3089525c7df7d39b211bcdf31fc2824e49d01c6b6187b07d0"
     },
@@ -57,6 +85,10 @@
       "required": true,
       "wheel": "customtkinter-5.2.2-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/customtkinter/customtkinter-5.2.2-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/customtkinter/customtkinter-5.2.2-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/customtkinter/customtkinter-5.2.2-py3-none-any.whl"
+      ],
       "sha256": "14ad3e7cd3cb3b9eb642b9d4e8711ae80d3f79fb82545ad11258eeffb2e6b37c"
     },
     {
@@ -65,6 +97,10 @@
       "required": true,
       "wheel": "darkdetect-0.8.0-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/darkdetect/darkdetect-0.8.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/darkdetect/darkdetect-0.8.0-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/darkdetect/darkdetect-0.8.0-py3-none-any.whl"
+      ],
       "sha256": "a7509ccf517eaad92b31c214f593dbcf138ea8a43b2935406bbd565e15527a85"
     },
     {
@@ -73,6 +109,10 @@
       "required": true,
       "wheel": "packaging-25.0-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/packaging/packaging-25.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/packaging/packaging-25.0-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/packaging/packaging-25.0-py3-none-any.whl"
+      ],
       "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484"
     },
     {
@@ -82,6 +122,10 @@
       "arch_specific": true,
       "wheel_x64": "charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
       "url_x64": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/charset-normalizer/charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
+      "urls_x64": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/charset-normalizer/charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/charset-normalizer/charset_normalizer-3.4.3-cp312-cp312-win_amd64.whl"
+      ],
       "sha256_x64": "86df271bf921c2ee3818f0522e9a5b8092ca2ad8b065ece5d7d9d0e9f4849bcc"
     },
     {
@@ -90,6 +134,10 @@
       "required": true,
       "wheel": "typing_extensions-4.15.0-py3-none-any.whl",
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/typing-extensions/typing_extensions-4.15.0-py3-none-any.whl",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/typing-extensions/typing_extensions-4.15.0-py3-none-any.whl",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/typing-extensions/typing_extensions-4.15.0-py3-none-any.whl"
+      ],
       "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
     }
   ],
