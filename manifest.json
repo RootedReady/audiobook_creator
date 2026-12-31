@@ -8,7 +8,7 @@
       "version": "1.2.0",
       "required": true,
       "wheel": "python_docx-1.2.0-py3-none-any.whl",
-      "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/python_docx-1.2.0-py3-none-any.whl",
+      "url": "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/python-docx/python_docx-1.2.0-py3-none-any.whl",
       "urls": [
         "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/packages/python-docx/python_docx-1.2.0-py3-none-any.whl",
         "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/python-docx/python_docx-1.2.0-py3-none-any.whl"
