@@ -92,5 +92,53 @@
       "url": "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/packages/typing-extensions/typing_extensions-4.15.0-py3-none-any.whl",
       "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548"
     }
+  ],
+  "packs": [
+    {
+      "id": "rootedready-voices-en-es-default",
+      "zip": "rootedready-voices-en-es-default.zip",
+      "type": "voices+samples",
+      "default": true,
+      "default_voice": "en_US-mike-medium",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/zips/rootedready-voices-en-es-default.zip",
+        "https://archive.org/download/rootedready-voices-en-es-default/rootedready-voices-en-es-default.zip",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/zips/rootedready-voices-en-es-default.zip"
+      ],
+      "sha256": "685f1ba03673373424ab56904d901d4caca3b03893ba231596d051cf5da28e5c"
+    },
+    {
+      "id": "rootedready-voices-en-es-pack-v1",
+      "zip": "rootedready-voices-en-es-pack-v1.zip",
+      "type": "voices+samples",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/zips/rootedready-voices-en-es-pack-v1.zip",
+        "https://archive.org/download/rootedready-voices-en-es-pack-v1/rootedready-voices-en-es-pack-v1.zip",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/zips/rootedready-voices-en-es-pack-v1.zip"
+      ],
+      "sha256": "117addec7889a1e9f8c8e543a44d8a19e1d423ec2e747ce1bf470d4832742383"
+    },
+    {
+      "id": "rootedready-voices-en-pack-v2",
+      "zip": "rootedready-voices-en-pack-v2.zip",
+      "type": "voices+samples",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/zips/rootedready-voices-en-pack-v2.zip",
+        "https://archive.org/download/rootedready-voices-en-pack-v2/rootedready-voices-en-pack-v2.zip",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/zips/rootedready-voices-en-pack-v2.zip"
+      ],
+      "sha256": "3bc229026ba8d58f8df2643d3aadfd6430bc4c68f62456d95b39a6a5a73e4e95"
+    },
+    {
+      "id": "rootedready-voices-samples",
+      "zip": "rootedready-voices-samples.zip",
+      "type": "samples",
+      "urls": [
+        "https://pub-fd74bd0e656e4c13bb1831fbfaac5d46.r2.dev/audiobook_creator/zips/rootedready-voices-samples.zip",
+        "https://archive.org/download/rootedready-voices-samples/rootedready-voices-samples.zip",
+        "https://github.com/RootedReady/audiobook_creator/raw/refs/heads/main/zips/rootedready-voices-samples.zip"
+      ],
+      "sha256": "6eef5f227c2a3ccec3d28d39295dc5272e2cf6ba354d51446f2d5df4dbf16776"
+    }
   ]
 }
